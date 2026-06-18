@@ -140,9 +140,6 @@ class HypothesisAgent:
             reasoning_trace=reasoning,
             payload=payload,
         )
-        await self._band.publish(msg)
-        await message_bus.publish(msg.model_dump())
-
         conn = self._db()
         conn.execute(
             "INSERT OR REPLACE INTO hypotheses "
@@ -159,4 +156,6 @@ class HypothesisAgent:
         )
         conn.commit()
         conn.close()
+        await self._band.publish(msg)
+        await message_bus.publish(msg.model_dump())
         logger.info("[hypothesis] hypothesis_brief published | exp=%s priority=%.3f", exp_id, priority)

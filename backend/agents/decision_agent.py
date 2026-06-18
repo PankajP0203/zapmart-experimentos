@@ -100,9 +100,9 @@ class DecisionAgent:
             reasoning_trace=reasoning,
             payload=out_payload,
         )
+        self._save(exp_id, outcome, out_payload)
         await self._band.publish(msg)
         await message_bus.publish(msg.model_dump())
-        self._save(exp_id, outcome, out_payload)
         logger.info("[decision] %s | exp=%s result=%s", outcome, exp_id, result)
 
     def _save(self, exp_id: str, outcome: str, payload: dict) -> None:

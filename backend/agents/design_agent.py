@@ -148,7 +148,7 @@ class DesignAgent:
             reasoning_trace=reasoning,
             payload=spec_payload,
         )
+        self._save_experiment(exp_id, spec_payload)
         await self._band.publish(msg)
         await message_bus.publish(msg.model_dump())
-        self._save_experiment(exp_id, spec_payload)
         logger.info("[design] spec | exp=%s n=%d days=%d", exp_id, n_per_arm, runtime_days)

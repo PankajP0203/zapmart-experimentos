@@ -91,9 +91,9 @@ class ResultsAgent:
             reasoning_trace=reasoning,
             payload=payload,
         )
+        self._save(exp_id, result, payload)
         await self._band.publish(msg)
         await message_bus.publish(msg.model_dump())
-        self._save(exp_id, result, payload)
         logger.info("[results] %s | exp=%s lift=%s%%", result, exp_id, exp_data.get("lift_pct"))
 
     def _save(self, exp_id: str, result: str, payload: dict) -> None:
