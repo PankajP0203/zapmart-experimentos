@@ -1,0 +1,25 @@
+{
+  "overall_conversion_rate": 0.284,
+  "dairy_conversion_rate": 0.312,
+  "cart_abandonment_rate": 0.673,
+  "high_value_cart_abandonment": 0.741,
+  "weekly_reorder_rate": 0.628,
+  "avg_basket_value_inr": 387,
+  "baseline_volatility": {
+    "dairy_conversion": 0.041,
+    "cart_abandonment": 0.058,
+    "reorder_rate": 0.044
+  },
+  "segment_sizes": {
+    "tuesday_morning_dairy_buyers": 4200,
+    "lapsed_high_value": 3100,
+    "loyal_dairy_cohort": 5800
+  },
+  "intervention_win_rates": {
+    "free_delivery_threshold_reduction": 0.62,
+    "speed_messaging": 0.58,
+    "timed_push_notification": 0.54,
+    "social_proof": 0.51,
+    "featured_placement": 0.47
+  }
+}

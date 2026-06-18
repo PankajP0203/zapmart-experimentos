@@ -1,0 +1,44 @@
+{
+  "priya": {
+    "id": "priya_001",
+    "rfv": "high_f_high_r_mid_v",
+    "cohort": "tuesday_morning_dairy_buyers",
+    "avg_order_interval_days": 6,
+    "avg_basket_inr": 380,
+    "streak_weeks": 4,
+    "propensity": {
+      "free_delivery": 0.85,
+      "discount": 0.22,
+      "gamification": 0.71,
+      "push_notification": 0.78
+    },
+    "channel_preference": ["push_notification", "homepage_banner"]
+  },
+  "rahul": {
+    "id": "rahul_001",
+    "rfv": "mid_f_low_r_high_v",
+    "cohort": "lapsed_high_value",
+    "days_since_last_order": 9,
+    "avg_basket_inr": 520,
+    "abandoned_cart_value_inr": 520,
+    "abandoned_cart_items": 6,
+    "streak_weeks": 0,
+    "propensity": {
+      "free_delivery": 0.61,
+      "discount": 0.74,
+      "social_proof": 0.68,
+      "push_notification": 0.55
+    },
+    "channel_preference": ["cart_banner", "push_notification"]
+  },
+  "new_user": {
+    "id": "new_001",
+    "rfv": "cold_start",
+    "cohort": null,
+    "orders": 0,
+    "pin_code": "560034",
+    "browsed_categories": ["dairy", "snacks"],
+    "propensity": null,
+    "channel_preference": ["homepage_banner"]
+  }
+}
